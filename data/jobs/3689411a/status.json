@@ -1,0 +1,1 @@
+{"status": "error", "message": "RuntimeError: Command failed: colmap feature_extractor --database_path /workspace/data/jobs/3689411a/work/db.db --image_path /workspace/data/jobs/3689411a/images --ImageReader.single_camera 1"}

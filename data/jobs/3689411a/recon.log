@@ -1,0 +1,29 @@
+
+$ colmap feature_extractor --database_path /workspace/data/jobs/3689411a/work/db.db --image_path /workspace/data/jobs/3689411a/images --ImageReader.single_camera 1
+qt.qpa.xcb: could not connect to display 
+qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, xcb.
+
+*** Aborted at 1756097969 (unix time) try "date -d @1756097969" if you are using GNU date ***
+PC: @                0x0 (unknown)
+*** SIGABRT (@0xc) received by PID 12 (TID 0x733dd0869080) from PID 12; stack trace: ***
+    @     0x733dd6419046 (unknown)
+    @     0x733dd46bf520 (unknown)
+    @     0x733dd47139fc pthread_kill
+    @     0x733dd46bf476 raise
+    @     0x733dd46a57f3 abort
+    @     0x733dd4cb5ba3 QMessageLogger::fatal()
+    @     0x733dd52bc713 QGuiApplicationPrivate::createPlatformIntegration()
+    @     0x733dd52bcc08 QGuiApplicationPrivate::createEventDispatcher()
+    @     0x733dd4ee5b17 QCoreApplicationPrivate::init()
+    @     0x733dd52bfb70 QGuiApplicationPrivate::init()
+    @     0x733dd59d3ced QApplicationPrivate::init()
+    @     0x64c2e1eaf3dd colmap::RunFeatureExtractor()
+    @     0x64c2e1ea1499 main
+    @     0x733dd46a6d90 (unknown)
+    @     0x733dd46a6e40 __libc_start_main
+    @     0x64c2e1ea43e5 _start
+
+[exit -6]
